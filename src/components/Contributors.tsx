@@ -1,4 +1,4 @@
-import type { QuartzComponent, QuartzComponentProps } from "@quartz-community/types";
+import type { QuartzComponent, QuartzComponentProps, QuartzComponentConstructor } from "@quartz-community/types";
 import { contributors } from "./contributorProfiles";
 
 const Contributors: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
@@ -110,4 +110,4 @@ Contributors.css = `
   }
 `;
 
-export default Contributors;
+export default (() => Contributors) satisfies QuartzComponentConstructor;

@@ -9,6 +9,11 @@ var contributors = {
     displayName: "G-Man",
     avatar: "/static/contributors/gman.png",
     catchphrase: "ImmSims ou nada. Mas como \xE9 nicho, acho que d\xE1 pra variar"
+  },
+  klawz: {
+    displayName: "Klawz",
+    avatar: "/static/contributors/klawz.png",
+    catchphrase: "Cyka!"
   }
 };
 
@@ -118,35 +123,9 @@ Contributors.css = `
     cursor: help;
   }
 `;
-var Contributors_default = Contributors;
-
-// src/components/HeroImage.tsx
-import { jsx as jsx2 } from "preact/jsx-runtime";
-var HeroImage = (props) => {
-  const hero = props.fileData?.frontmatter?.hero;
-  if (!hero) return null;
-  return /* @__PURE__ */ jsx2("div", { class: "hero-image popover-hint", children: /* @__PURE__ */ jsx2("img", { src: hero, alt: props.fileData?.frontmatter?.title ?? "" }) });
-};
-HeroImage.css = `
-  .hero-image {
-    width: 100%;
-    margin-bottom: 1rem;
-    border-radius: 8px;
-    overflow: hidden;
-  }
-
-  .hero-image img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-  }
-`;
-var HeroImage_default = HeroImage;
+var Contributors_default = (() => Contributors);
 export {
   Contributors_default as Contributors,
-  HeroImage_default as HeroImage,
   contributors
 };
 //# sourceMappingURL=index.js.map

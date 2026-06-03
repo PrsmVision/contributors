@@ -1,1 +1,1 @@
-export { Contributors, HeroImage, contributors } from "./components";
+export { Contributors, contributors } from "./components";

@@ -1,2 +1,2 @@
-export { Contributors, HeroImage, contributors } from './components/index.js';
+export { Contributors, contributors } from './components/index.js';
 import '@quartz-community/types';

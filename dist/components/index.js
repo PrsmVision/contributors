@@ -2,17 +2,17 @@
 var contributors = {
   lyr: {
     displayName: "Lyreon",
-    avatar: "/static/contributors/lyr.png",
+    avatar: "/PrismaVision/static/contributors/lyr.png",
     catchphrase: "A Historia de todas as Sociedades ate aqui \xE9 a de um lobby de CoD."
   },
   gman: {
     displayName: "G-Man",
-    avatar: "/static/contributors/gman.png",
+    avatar: "/PrismaVision/static/contributors/gman.png",
     catchphrase: "ImmSims ou nada. Mas como \xE9 nicho, acho que d\xE1 pra variar"
   },
   klawz: {
     displayName: "Klawz",
-    avatar: "/static/contributors/klawz.png",
+    avatar: "/PrismaVision/static/contributors/klawz.png",
     catchphrase: "Cyka!"
   }
 };

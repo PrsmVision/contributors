@@ -19,7 +19,9 @@ var contributors = {
 
 // src/components/Contributors.tsx
 import { jsx, jsxs } from "preact/jsx-runtime";
-var Contributors = ({ fileData, allFiles }) => {
+var Contributors = (props) => {
+  if (!props?.fileData) return null;
+  const { fileData, allFiles } = props;
   const raw = fileData?.frontmatter?.contributors;
   if (!raw) return null;
   const keys = Array.isArray(raw) ? raw : [raw];

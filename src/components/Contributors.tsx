@@ -1,7 +1,10 @@
 import type { QuartzComponent, QuartzComponentProps, QuartzComponentConstructor } from "@quartz-community/types";
 import { contributors } from "./contributorProfiles";
 
-const Contributors: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
+const Contributors: QuartzComponent = (props?: QuartzComponentProps) => {
+  if (!props?.fileData) return null;
+  const { fileData, allFiles } = props;
+
   const raw = fileData?.frontmatter?.contributors;
   if (!raw) return null;
 

@@ -18,6 +18,6 @@ export const contributors: Record<string, ContributorProfile> = {
   klawz: {
     displayName: "Klawz",
     avatar: "/PrismaVision/static/contributors/klawz.png",
-    catchphrase: "Cyka!",
+    catchphrase: "Cyka Blyat!",
   },
 };
